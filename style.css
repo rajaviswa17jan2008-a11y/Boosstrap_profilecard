@@ -1,0 +1,122 @@
+
+body {
+    background: #f3f2ef;
+    font-family: 'Segoe UI', sans-serif;
+    color: #000;
+}
+
+/* CARD */
+.profile-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: 0.2s;
+}
+.profile-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.profile-img-wrapper {
+    position: relative;
+}
+.profile-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #0a66c2;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* STATUS */
+.status {
+    width: 12px;
+    height: 12px;
+    background: #1dbf73;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 5px;
+    right: 30px;
+    border: 2px solid white;
+}
+
+/* TEXT */
+h5 {
+    margin-top: 10px;
+    font-weight: 600;
+}
+p {
+    margin: 3px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* BIO */
+.bio { font-size: 13px; }
+
+/* SKILLS */
+.skills span {
+    background: #eef3f8;
+    color: #0a66c2;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin: 2px;
+    display: inline-block;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+/* BUTTON */
+.followBtn {
+    background: #0a66c2;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 15px;
+    color: white;
+}
+.followBtn:hover {
+    background: #004182;
+}
+
+/* LIKE */
+.likeBtn {
+    cursor: pointer;
+    font-size: 18px;
+}
+.liked {
+    color: red;
+}
+
+/* VIEW MORE */
+.more {
+    display: none;
+    font-size: 13px;
+}
+.more.show {
+    display: block;
+}
+
+/* FOOTER */
+.footer {
+    background: white;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 1px solid #ddd;
+}
+.footer a {
+    margin: 0 10px;
+    font-size: 20px;
+    color: #555;
+}
+.footer a:hover {
+    color: #0a66c2;
+}
